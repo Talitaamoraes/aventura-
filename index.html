@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Segredos da Floresta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- CAPA -->
+    <div id="passo-0" class="passo ativo capa">
+        <h1>🌌 Segredos da Floresta</h1>
+        <p>Suas escolhas vão decidir seu destino...</p>
+        <button class="btn-avancar" data-proximo="1">Iniciar</button>
+    </div>
+
+    <!-- PASSO 1 -->
+    <div id="passo-1" class="passo">
+        <p>Você acorda em uma floresta escura. O que faz?</p>
+        <button class="btn-avancar" data-proximo="2">🌲 Seguir a trilha</button>
+        <button class="btn-avancar" data-proximo="3">🔦 Seguir a luz</button>
+    </div>
+
+    <!-- PASSO 2 -->
+    <div id="passo-2" class="passo">
+        <p>A trilha se divide em dois caminhos.</p>
+        <button class="btn-avancar" data-proximo="4">⬅ Esquerda</button>
+        <button class="btn-avancar" data-proximo="5">➡ Direita</button>
+        <button class="btn-voltar" data-voltar="1">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 3 -->
+    <div id="passo-3" class="passo">
+        <p>Você encontra uma cabana iluminada.</p>
+        <button class="btn-avancar" data-proximo="6">🏠 Entrar</button>
+        <button class="btn-avancar" data-proximo="7">🏃 Fugir</button>
+        <button class="btn-voltar" data-voltar="1">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 4 -->
+    <div id="passo-4" class="passo">
+        <p>Você encontra um rio perigoso.</p>
+        <button class="btn-avancar" data-proximo="8">🏊 Atravessar</button>
+        <button class="btn-avancar" data-proximo="9">🚶 Voltar</button>
+        <button class="btn-voltar" data-voltar="2">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 5 -->
+    <div id="passo-5" class="passo">
+        <p>Você encontra um baú misterioso.</p>
+        <button class="btn-avancar" data-proximo="10">💰 Abrir</button>
+        <button class="btn-avancar" data-proximo="11">❌ Ignorar</button>
+        <button class="btn-voltar" data-voltar="2">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 6 -->
+    <div id="passo-6" class="passo">
+        <p>Um velho aparece e fala com você.</p>
+        <button class="btn-avancar" data-proximo="12">🤝 Confiar</button>
+        <button class="btn-avancar" data-proximo="13">❌ Desconfiar</button>
+        <button class="btn-voltar" data-voltar="3">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 7 -->
+    <div id="passo-7" class="passo">
+        <p>Você corre e encontra uma saída da floresta 🎉</p>
+        <button class="btn-avancar" data-proximo="0">🔄 Jogar novamente</button>
+        <button class="btn-voltar" data-voltar="3">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 8 -->
+    <div id="passo-8" class="passo">
+        <p>A correnteza te leva... fim 😢</p>
+        <button class="btn-avancar" data-proximo="0">🔄 Tentar novamente</button>
+        <button class="btn-voltar" data-voltar="4">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 9 -->
+    <div id="passo-9" class="passo">
+        <p>Você evita o perigo e volta em segurança.</p>
+        <button class="btn-avancar" data-proximo="2">↩ Voltar para trilha</button>
+        <button class="btn-voltar" data-voltar="4">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 10 -->
+    <div id="passo-10" class="passo">
+        <p>O baú tinha um tesouro! Você venceu 🎉</p>
+        <button class="btn-avancar" data-proximo="0">🔄 Jogar novamente</button>
+        <button class="btn-voltar" data-voltar="5">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 11 -->
+    <div id="passo-11" class="passo">
+        <p>Você perde a chance e se perde na floresta 😢</p>
+        <button class="btn-avancar" data-proximo="0">🔄 Tentar novamente</button>
+        <button class="btn-voltar" data-voltar="5">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 12 -->
+    <div id="passo-12" class="passo">
+        <p>O velho te ajuda a sair da floresta 🎉</p>
+        <button class="btn-avancar" data-proximo="0">🔄 Jogar novamente</button>
+        <button class="btn-voltar" data-voltar="6">⬅ Voltar</button>
+    </div>
+
+    <!-- PASSO 13 -->
+    <div id="passo-13" class="passo">
+        <p>Era uma armadilha... fim 😨</p>
+        <button class="btn-avancar" data-proximo="0">🔄 Tentar novamente</button>
+        <button class="btn-voltar" data-voltar="6">⬅ Voltar</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
